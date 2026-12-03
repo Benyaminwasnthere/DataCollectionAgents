@@ -1,7 +1,9 @@
 # Virtual environment
 .venv/
-plane_kb.json
+
 # Python cache
 __pycache__/
 *.py[cod]
 *$py.class
+# Project data / knowledge base
+plane_kb.json

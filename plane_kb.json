@@ -144,6 +144,176 @@
       "name": "Tupolev Tu-214",
       "source": "discover_agent",
       "collected": false
+    },
+    {
+      "name": "Airbus A330-200",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "Airbus A330-300",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "Airbus A340-200",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "Airbus A340-300",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "Boeing 737-800",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "Boeing 737-900",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "Boeing 747-8 Intercontinental",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "Boeing 777-200LR",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "Boeing 787-10",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "Airbus A350-900",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "Airbus A350-1000",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "Boeing 737 MAX 10",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "Boeing 737 MAX 9",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "Airbus A320-200",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "Airbus A320neo",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "Boeing 777X-9",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "Now Zr-20",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "Sikorsky S-29",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "Mitsubishi 290",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "Heavy-lift Antonov An-32",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "Dornier Do 31",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "Gulfstream 41",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "L-1011 TriStar",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "Fokker 50",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "Airbus A321LR",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "Gulfstream G650",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "Tupolev Tu-144",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "Fokker 70",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "Dornier 328",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "Beechcraft Starship",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "Bombardier CRJ-1000",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "Dassault Falcon 900EX",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "Heavy-lift Lockheed C-5M",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "Gulfstream G280",
+      "source": "discover_agent",
+      "collected": false
     }
   ]
 }
