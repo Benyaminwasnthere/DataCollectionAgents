@@ -1,0 +1,149 @@
+{
+  "planes": [
+    {
+      "name": "Airbus A220",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "Boeing 747-8",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "Airbus A350 XWB",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "Boeing 787-9",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "Airbus A380",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "Nakajima Ki-200",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "Aeroflot Antonov An-8",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "Fokker F.7M-3 Super Mars",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "Fokker F.28F-1000 Friendship",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "Dornier Do 328",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "Dornier Do 328J",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "Dornier Do 328C",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "Dornier Do 328E",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "Airbus A330neo",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "Boeing 737 MAX",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "Boeing 767-300ER",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "Boeing 777-300ER",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "Bombardier CRJ-900",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "Bombardier Q400",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "Cessna CitationJet M2",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "Embraer ERJ-190",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "Embraer ERJ-175",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "Antonov An-124",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "Antonov An-225",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "Ilyushin Il-76",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "Ilyushin Il-96",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "Ilyushin Il-98",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "Tupolev Tu-204",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "Tupolev Tu-214",
+      "source": "discover_agent",
+      "collected": false
+    }
+  ]
+}

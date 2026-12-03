@@ -1,6 +1,6 @@
 # Virtual environment
 .venv/
-
+plane_kb.json
 # Python cache
 __pycache__/
 *.py[cod]

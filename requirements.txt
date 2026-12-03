@@ -6,3 +6,5 @@ imagehash
 Pillow
 pydantic
 python-dotenv
+duckduckgo-search
+ddgs
