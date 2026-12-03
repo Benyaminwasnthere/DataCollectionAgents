@@ -121,4 +121,17 @@ py -m venv .venv
 # macOS / Linux
 rm -rf .venv
 python3 -m venv .venv
+
+> **Prerequisite:** You will need **Ollama** installed and running locally (`http://localhost:11434`), with your required models pulled (for example, `ollama pull llama3.2:3b` and `ollama pull moondream:latest`), before running the application.
+
+## 8. Install Ollama (System Prerequisite)
+
+You will need **Ollama** running on your machine so your Python agents can call local LLMs and vision models:
+
+```bash
+# Windows (PowerShell)
+irm [https://ollama.com/install.ps1](https://ollama.com/install.ps1) | iex
+
+# macOS / Linux
+curl -fsSL [https://ollama.com/install.sh](https://ollama.com/install.sh) | sh
 ```
