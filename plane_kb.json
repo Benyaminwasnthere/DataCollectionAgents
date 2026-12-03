@@ -314,6 +314,326 @@
       "name": "Gulfstream G280",
       "source": "discover_agent",
       "collected": false
+    },
+    {
+      "name": "Boeing 787-8",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "Boeing 737 MAX 8",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "Airbus A321neo",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "Airbus A220-100",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "Boeing 757-200",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "Airbus A330-800",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "Airbus A380-800",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "Boeing 767-400ER",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "Boeing 747-400ER",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "Airbus A330-900",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "Boeing 777-200ER",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "Boeing 787 Dreamliner",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "Boeing 747-400",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "Boeing 757-300",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "Airbus A340-500",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "Boeing 787-9 Dreamliner",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "Airbus A340-600",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "Boeing 767-200ER",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "Airbus A350",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "Airbus A321XLR",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "Boeing 777F",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "Airbus A330-900NEO",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "Airbus A320-200NEO",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "Boeing 757-800",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "Boeing 737-900ER",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "Butler,",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "Boeing 777X-8",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "Embraer ERJ-145",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "Embraer R-97",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "Embraer R-90",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "Bombardier CRJ-900LR",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "Bombardier CRJ-1000LR",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "Airbus A321-200",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "Boeing 737-700",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "McDonnell Douglas MD-11",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "McDonnell Douglas MD-12",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "Lockheed L-1011 TriStar",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "Lockheed L-1011-1V",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "Cessna Citation X+",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "Airbus A220-300",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "Airbus A350-900ULR",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "Airbus A350-900LR",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "Boeing 737-600",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "Boeing 737-500",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "A320neo",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "A330neo",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "A350XWB",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "A380",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "A350-900",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "A350-1000",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "A330-300",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "A330-800",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "A330-900",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "B737-800",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "B737-900",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "B737-1000",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "B777-300ER",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "B777-200LR",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "B747-8",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "B747-400",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "B757-200",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "B767-300ER",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "B777X",
+      "source": "discover_agent",
+      "collected": false
+    },
+    {
+      "name": "B787-9",
+      "source": "discover_agent",
+      "collected": false
     }
   ]
 }
